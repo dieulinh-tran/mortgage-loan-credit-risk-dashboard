@@ -1,5 +1,7 @@
 # Mortgage Loan Portfolio & Credit Risk Dashboard (Power BI)
 
+👉 **[Click here to interact with the Live Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzdlODZkM2QtNWE5OS00YjA2LThiN2YtMzYwZWNjNjIwMzcxIiwidCI6ImFmMWYzNzUzLTM5MjUtNGU2Zi05NDliLTk3YzAwNzMyMDgwMyIsImMiOjEwfQ%3D%3D)
+
 Interactive 5-page Power BI dashboard analyzing **2,000 mortgage loan applications** (~**$1.06B** total loan volume) to monitor portfolio performance, borrower demographics, and collateral risk.
 
 ## Key Highlights
